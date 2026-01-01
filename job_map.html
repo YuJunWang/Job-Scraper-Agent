@@ -1,0 +1,3425 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8107fac5be4d67def5a0d58f7709f85f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8107fac5be4d67def5a0d58f7709f85f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8107fac5be4d67def5a0d58f7709f85f = L.map(
+                "map_8107fac5be4d67def5a0d58f7709f85f",
+                {
+                    center: [23.6, 120.9],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 8,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2a1af850f2bcae4a325651be68b9a700 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_2a1af850f2bcae4a325651be68b9a700.addTo(map_8107fac5be4d67def5a0d58f7709f85f);
+        
+    
+            var marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_d4b1ca74d7fa370b31a107f6e3675dc1 = L.marker(
+                [25.0375198, 121.5636796],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_7e0f763c4b4de0995da678cf8e8d92c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e50c2672f00b3257f0ed53a477fbdffc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_688208d7bcc72ab2ee349e7750674270 = $(`<div id="html_688208d7bcc72ab2ee349e7750674270" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>美商泰優</b></h4>                 <h5><a href="https://www.104.com.tw/job/6w33e" target="_blank">線上中英文客服（文字）-Teammate｜美商泰優｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 38000</p>                 <p>📍 <b>地點:</b> 台北市</p>                 <p>🛠 <b>技能:</b> ['Mandarin', 'English', 'Customer Service Tools', 'Data Privacy Compliance']</p>             </div>             </div>`)[0];
+                popup_e50c2672f00b3257f0ed53a477fbdffc.setContent(html_688208d7bcc72ab2ee349e7750674270);
+            
+        
+
+        marker_d4b1ca74d7fa370b31a107f6e3675dc1.bindPopup(popup_e50c2672f00b3257f0ed53a477fbdffc)
+        ;
+
+        
+    
+    
+            marker_d4b1ca74d7fa370b31a107f6e3675dc1.bindTooltip(
+                `<div>
+                     美商泰優 - 38000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d4b1ca74d7fa370b31a107f6e3675dc1.setIcon(icon_7e0f763c4b4de0995da678cf8e8d92c1);
+            
+    
+            var marker_e25e4d0054e0f11b215bd70b9d3501f7 = L.marker(
+                [25.0775308, 121.3916021],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_17011649fbe4fd1fa1679ec9265bad58 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ee2ce5ad297e09507638283e86e757a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_83c577477af1b449f0dab872c6586092 = $(`<div id="html_83c577477af1b449f0dab872c6586092" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>詠鋐智能</b></h4>                 <h5><a href="https://www.104.com.tw/job/8rc7d" target="_blank">資料科學家 (Data Scientist – Product-Oriented)｜詠鋐智能｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 130000</p>                 <p>📍 <b>地點:</b> 新北市林口區</p>                 <p>🛠 <b>技能:</b> ['Python', 'pandas', 'scikit-learn', 'XGBoost', 'LightGBM', 'joblib', 'Optuna', 'Auto-sklearn', 'PyCaret', 'H2O', 'TPOT', 'FLAML', 'MLflow', 'Airflow', 'Metaflow', 'Feature Store', 'SHAP', 'LIME', 'AutoML', 'MLOps']</p>             </div>             </div>`)[0];
+                popup_7ee2ce5ad297e09507638283e86e757a.setContent(html_83c577477af1b449f0dab872c6586092);
+            
+        
+
+        marker_e25e4d0054e0f11b215bd70b9d3501f7.bindPopup(popup_7ee2ce5ad297e09507638283e86e757a)
+        ;
+
+        
+    
+    
+            marker_e25e4d0054e0f11b215bd70b9d3501f7.bindTooltip(
+                `<div>
+                     詠鋐智能 - 130000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e25e4d0054e0f11b215bd70b9d3501f7.setIcon(icon_17011649fbe4fd1fa1679ec9265bad58);
+            
+    
+            var marker_8f5f37295da7803b8f4cf550f60858a7 = L.marker(
+                [25.0375198, 121.5636796],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_febdc4ef6c83f18c6b87e574b3146263 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c2e5c06a11d964baa76b38549d7a5b06 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9919a4e8c1d505700aa1a79c6eaa00cd = $(`<div id="html_9919a4e8c1d505700aa1a79c6eaa00cd" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>海科科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8v0wk" target="_blank">【外商】Data Scientist (資料科學家) #Fintech [BIT]｜海科科技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> 台北市</p>                 <p>🛠 <b>技能:</b> ['Python', '機器學習', 'SQL', '資料分析']</p>             </div>             </div>`)[0];
+                popup_c2e5c06a11d964baa76b38549d7a5b06.setContent(html_9919a4e8c1d505700aa1a79c6eaa00cd);
+            
+        
+
+        marker_8f5f37295da7803b8f4cf550f60858a7.bindPopup(popup_c2e5c06a11d964baa76b38549d7a5b06)
+        ;
+
+        
+    
+    
+            marker_8f5f37295da7803b8f4cf550f60858a7.bindTooltip(
+                `<div>
+                     海科科技 - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8f5f37295da7803b8f4cf550f60858a7.setIcon(icon_febdc4ef6c83f18c6b87e574b3146263);
+            
+    
+            var marker_734dce960ba149fe282fb2f6841711ee = L.marker(
+                [25.0643611, 121.533468],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_732ed2526fef16eb11349ea43b76f3b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_86c3b815bd5d55a377dc2c60ef45335c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_721bd15ddb42c1dfa47bd3f204f1e524 = $(`<div id="html_721bd15ddb42c1dfa47bd3f204f1e524" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>學思行數位行銷</b></h4>                 <h5><a href="https://www.104.com.tw/job/8jmq6" target="_blank">數據科學家（Data Scientist）｜學思行數位行銷｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市中山區</p>                 <p>🛠 <b>技能:</b> ['Python', 'R', 'Tableau', 'Power BI', '統計分析']</p>             </div>             </div>`)[0];
+                popup_86c3b815bd5d55a377dc2c60ef45335c.setContent(html_721bd15ddb42c1dfa47bd3f204f1e524);
+            
+        
+
+        marker_734dce960ba149fe282fb2f6841711ee.bindPopup(popup_86c3b815bd5d55a377dc2c60ef45335c)
+        ;
+
+        
+    
+    
+            marker_734dce960ba149fe282fb2f6841711ee.bindTooltip(
+                `<div>
+                     學思行數位行銷 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_734dce960ba149fe282fb2f6841711ee.setIcon(icon_732ed2526fef16eb11349ea43b76f3b4);
+            
+    
+            var marker_e99e16e35042f71973e74d88a06e94a4 = L.marker(
+                [24.14138, 120.67104],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_bf451137c629f38c39b1e205a2d37251 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_abe64d11e9cee8aa2fd277de1eaa4663 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8ef8ece3c9cd4c56024822d0231aac26 = $(`<div id="html_8ef8ece3c9cd4c56024822d0231aac26" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>瑋恆科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8tpvr" target="_blank">資料科學家 Data Scientist｜瑋恆科技｜台中市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台中市西區</p>                 <p>🛠 <b>技能:</b> ['Excel公式運用', '統計分析', 'ML/DL模型建構', '數據分析系統設計', 'GA分析', '用戶標籤設計']</p>             </div>             </div>`)[0];
+                popup_abe64d11e9cee8aa2fd277de1eaa4663.setContent(html_8ef8ece3c9cd4c56024822d0231aac26);
+            
+        
+
+        marker_e99e16e35042f71973e74d88a06e94a4.bindPopup(popup_abe64d11e9cee8aa2fd277de1eaa4663)
+        ;
+
+        
+    
+    
+            marker_e99e16e35042f71973e74d88a06e94a4.bindTooltip(
+                `<div>
+                     瑋恆科技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e99e16e35042f71973e74d88a06e94a4.setIcon(icon_bf451137c629f38c39b1e205a2d37251);
+            
+    
+            var marker_7722ad5aaad12dc5b0e0c8438db1b96a = L.marker(
+                [25.0775308, 121.3916021],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_b8a36fbae3b6f4418e163f74288b2829 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b38fe2268eccb172aafb3383ae6efc5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b6ee8e7f7c794e0d226ef0c73f358327 = $(`<div id="html_b6ee8e7f7c794e0d226ef0c73f358327" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>詠鋐智能</b></h4>                 <h5><a href="https://www.104.com.tw/job/89ndh" target="_blank">資料科學家 (Data Scientist – Solution Delivery)｜詠鋐智能｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 129167</p>                 <p>📍 <b>地點:</b> 新北市林口區</p>                 <p>🛠 <b>技能:</b> ['Python', 'pandas', 'numpy', 'scikit-learn', 'XGBoost', 'DataRobot', 'MLflow', 'Airflow']</p>             </div>             </div>`)[0];
+                popup_3b38fe2268eccb172aafb3383ae6efc5.setContent(html_b6ee8e7f7c794e0d226ef0c73f358327);
+            
+        
+
+        marker_7722ad5aaad12dc5b0e0c8438db1b96a.bindPopup(popup_3b38fe2268eccb172aafb3383ae6efc5)
+        ;
+
+        
+    
+    
+            marker_7722ad5aaad12dc5b0e0c8438db1b96a.bindTooltip(
+                `<div>
+                     詠鋐智能 - 129167
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7722ad5aaad12dc5b0e0c8438db1b96a.setIcon(icon_b8a36fbae3b6f4418e163f74288b2829);
+            
+    
+            var marker_9e640cb0a11c0bb482c4d070db6c7d9c = L.marker(
+                [25.0323611, 121.518267],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_6502602fc6fec28192397b69d023d649 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a2908dcd891a5fe0354fad38e9b34c83 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e0ac65a885754262640ee05a408f8ef8 = $(`<div id="html_e0ac65a885754262640ee05a408f8ef8" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>OpenNet_開網</b></h4>                 <h5><a href="https://www.104.com.tw/job/8dv88" target="_blank">Data Scientist｜OpenNet_開網｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 112917</p>                 <p>📍 <b>地點:</b> 台北市中正區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', '機器學習', '資料探勘', '機率分析', 'LLM', 'NLP', '資料視覺化']</p>             </div>             </div>`)[0];
+                popup_a2908dcd891a5fe0354fad38e9b34c83.setContent(html_e0ac65a885754262640ee05a408f8ef8);
+            
+        
+
+        marker_9e640cb0a11c0bb482c4d070db6c7d9c.bindPopup(popup_a2908dcd891a5fe0354fad38e9b34c83)
+        ;
+
+        
+    
+    
+            marker_9e640cb0a11c0bb482c4d070db6c7d9c.bindTooltip(
+                `<div>
+                     OpenNet_開網 - 112917
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9e640cb0a11c0bb482c4d070db6c7d9c.setIcon(icon_6502602fc6fec28192397b69d023d649);
+            
+    
+            var marker_f400d3cbd716d266218f95810b31b711 = L.marker(
+                [24.8066333, 120.9686833],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_fc68a8e37b829fbe50c683bae29ab09c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ec8f256be521b83d800b66682c03af6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_22970ba678bdd351b5bf4a415fb855d2 = $(`<div id="html_22970ba678bdd351b5bf4a415fb855d2" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>世界先進積體電路</b></h4>                 <h5><a href="https://www.104.com.tw/job/8twio" target="_blank">VIS250075-【2026研發替代役RDSS】AI/大數據工程師(新竹廠)｜世界先進積體電路｜新竹市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新竹市</p>                 <p>🛠 <b>技能:</b> ['Python', 'Angular', 'Node.JS', 'SQL', 'LLM']</p>             </div>             </div>`)[0];
+                popup_9ec8f256be521b83d800b66682c03af6.setContent(html_22970ba678bdd351b5bf4a415fb855d2);
+            
+        
+
+        marker_f400d3cbd716d266218f95810b31b711.bindPopup(popup_9ec8f256be521b83d800b66682c03af6)
+        ;
+
+        
+    
+    
+            marker_f400d3cbd716d266218f95810b31b711.bindTooltip(
+                `<div>
+                     世界先進積體電路 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f400d3cbd716d266218f95810b31b711.setIcon(icon_fc68a8e37b829fbe50c683bae29ab09c);
+            
+    
+            var marker_cc5086ed6ebeca9a105e6a5132511ea9 = L.marker(
+                [24.839682, 121.0040779],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_44cf9aac19fcb2fa1f6be818e1ffded3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0d40d6cf969d12e030afabf670e79f65 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9cfd69f9831d25c22c95b11173ec895f = $(`<div id="html_9cfd69f9831d25c22c95b11173ec895f" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>Qualcomm Semiconductor Corporation_高通半導體</b></h4>                 <h5><a href="https://www.104.com.tw/job/8x0r7" target="_blank">Digital Product and Test Development Engineer (3083385)｜Qualcomm Semiconductor Corporation_高通半導體｜新竹縣－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新竹縣竹北市</p>                 <p>🛠 <b>技能:</b> ['C++', 'Python', 'Data Analysis', 'Semiconductor Physics', 'Digital Communication', 'ATE']</p>             </div>             </div>`)[0];
+                popup_0d40d6cf969d12e030afabf670e79f65.setContent(html_9cfd69f9831d25c22c95b11173ec895f);
+            
+        
+
+        marker_cc5086ed6ebeca9a105e6a5132511ea9.bindPopup(popup_0d40d6cf969d12e030afabf670e79f65)
+        ;
+
+        
+    
+    
+            marker_cc5086ed6ebeca9a105e6a5132511ea9.bindTooltip(
+                `<div>
+                     Qualcomm Semiconductor Corporation_高通半導體 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cc5086ed6ebeca9a105e6a5132511ea9.setIcon(icon_44cf9aac19fcb2fa1f6be818e1ffded3);
+            
+    
+            var marker_cc93290e54f58d790e9c2570c02c1491 = L.marker(
+                [25.069664, 121.5889983],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_c4fe2879a389fbf5f74bb997ccaa6de9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a636f08a6b4740b6cc0b9617426686a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0789d02f53e000a1b0588fb6a334c685 = $(`<div id="html_0789d02f53e000a1b0588fb6a334c685" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>智安科創</b></h4>                 <h5><a href="https://www.104.com.tw/job/8uxaq" target="_blank">Data Scientist/資料科學家｜智安科創｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市內湖區</p>                 <p>🛠 <b>技能:</b> ['Python', 'Pandas', 'NumPy', 'scikit-learn', 'Git', 'Linux', 'PyTorch', 'TensorFlow', 'SQL', 'NoSQL', 'Docker', 'AWS']</p>             </div>             </div>`)[0];
+                popup_0a636f08a6b4740b6cc0b9617426686a.setContent(html_0789d02f53e000a1b0588fb6a334c685);
+            
+        
+
+        marker_cc93290e54f58d790e9c2570c02c1491.bindPopup(popup_0a636f08a6b4740b6cc0b9617426686a)
+        ;
+
+        
+    
+    
+            marker_cc93290e54f58d790e9c2570c02c1491.bindTooltip(
+                `<div>
+                     智安科創 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cc93290e54f58d790e9c2570c02c1491.setIcon(icon_c4fe2879a389fbf5f74bb997ccaa6de9);
+            
+    
+            var marker_5807cbcd9595d81cacb56a36eee2d1fb = L.marker(
+                [25.061486, 121.488102],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_256b07cb8a806c97a96d17eda9b270af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7dfc2851e0e937ed8966d6defd0f6a80 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e83acbd29bf1cdafddae03034e15aff6 = $(`<div id="html_e83acbd29bf1cdafddae03034e15aff6" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>55688集團_台灣智慧生活網</b></h4>                 <h5><a href="https://www.104.com.tw/job/88nmv" target="_blank">資料科學家 Data Scientist(大數據發展事業處)｜55688集團_台灣智慧生活網｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新北市三重區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', '機器學習', '深度學習', 'GCP', '數據分析', '模型優化']</p>             </div>             </div>`)[0];
+                popup_7dfc2851e0e937ed8966d6defd0f6a80.setContent(html_e83acbd29bf1cdafddae03034e15aff6);
+            
+        
+
+        marker_5807cbcd9595d81cacb56a36eee2d1fb.bindPopup(popup_7dfc2851e0e937ed8966d6defd0f6a80)
+        ;
+
+        
+    
+    
+            marker_5807cbcd9595d81cacb56a36eee2d1fb.bindTooltip(
+                `<div>
+                     55688集團_台灣智慧生活網 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5807cbcd9595d81cacb56a36eee2d1fb.setIcon(icon_256b07cb8a806c97a96d17eda9b270af);
+            
+    
+            var marker_53dcce1717d89bbb5acd0a0e2499cdf2 = L.marker(
+                [25.065986, 121.515514],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_605d93fbeab6a4a4b29d829b35ca5d88 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5396cd2f2f2990373000f098c1293c52 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_144cba0546d4a48399bcf838ce08a9b4 = $(`<div id="html_144cba0546d4a48399bcf838ce08a9b4" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>雷泰光電</b></h4>                 <h5><a href="https://www.104.com.tw/job/8iatt" target="_blank">Senior Data Scientist｜雷泰光電｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市大同區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'AWS', '電腦視覺', '機器學習', '深度學習']</p>             </div>             </div>`)[0];
+                popup_5396cd2f2f2990373000f098c1293c52.setContent(html_144cba0546d4a48399bcf838ce08a9b4);
+            
+        
+
+        marker_53dcce1717d89bbb5acd0a0e2499cdf2.bindPopup(popup_5396cd2f2f2990373000f098c1293c52)
+        ;
+
+        
+    
+    
+            marker_53dcce1717d89bbb5acd0a0e2499cdf2.bindTooltip(
+                `<div>
+                     雷泰光電 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_53dcce1717d89bbb5acd0a0e2499cdf2.setIcon(icon_605d93fbeab6a4a4b29d829b35ca5d88);
+            
+    
+            var marker_e1070f577eaa11e9203b658cbf13d625 = L.marker(
+                [25.0643611, 121.533468],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_c1eacacfc14e65e0e61b901f257bc4eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9663d175e55f6a21650f57492789c1e5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d7a1ef34e94229f57b675a937aea500 = $(`<div id="html_2d7a1ef34e94229f57b675a937aea500" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>日成科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/89sj9" target="_blank">AI工程師/Data Scientist｜日成科技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 50000</p>                 <p>📍 <b>地點:</b> 台北市中山區</p>                 <p>🛠 <b>技能:</b> ['機器學習', 'Python', 'C++', '資料挖掘', '神經網絡', '預測分析', '內燃機原理']</p>             </div>             </div>`)[0];
+                popup_9663d175e55f6a21650f57492789c1e5.setContent(html_2d7a1ef34e94229f57b675a937aea500);
+            
+        
+
+        marker_e1070f577eaa11e9203b658cbf13d625.bindPopup(popup_9663d175e55f6a21650f57492789c1e5)
+        ;
+
+        
+    
+    
+            marker_e1070f577eaa11e9203b658cbf13d625.bindTooltip(
+                `<div>
+                     日成科技 - 50000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e1070f577eaa11e9203b658cbf13d625.setIcon(icon_c1eacacfc14e65e0e61b901f257bc4eb);
+            
+    
+            var marker_1c4be57891b9d7f7fd14239014183eb2 = L.marker(
+                [24.972201, 121.443348],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_cba577ed5ad872b250d7fc89d36455df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_66d5277eac26dd9ff3ce806bb2e1a8b1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_377c8453d589dfe0faea3bf775939720 = $(`<div id="html_377c8453d589dfe0faea3bf775939720" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>鴻海精密工業</b></h4>                 <h5><a href="https://www.104.com.tw/job/7hpkl" target="_blank">數據科學家(統計) Data Scientist(Statistician) (Data Science & AI Team)｜鴻海精密工業｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新北市土城區</p>                 <p>🛠 <b>技能:</b> ['Python', 'R', 'Java', 'Machine Learning', 'Statistical Modeling', 'Deep Learning', 'Econometric Modeling', 'Optimization Algorithm', 'Numerical Simulation']</p>             </div>             </div>`)[0];
+                popup_66d5277eac26dd9ff3ce806bb2e1a8b1.setContent(html_377c8453d589dfe0faea3bf775939720);
+            
+        
+
+        marker_1c4be57891b9d7f7fd14239014183eb2.bindPopup(popup_66d5277eac26dd9ff3ce806bb2e1a8b1)
+        ;
+
+        
+    
+    
+            marker_1c4be57891b9d7f7fd14239014183eb2.bindTooltip(
+                `<div>
+                     鴻海精密工業 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1c4be57891b9d7f7fd14239014183eb2.setIcon(icon_cba577ed5ad872b250d7fc89d36455df);
+            
+    
+            var marker_04e7eb8a3533b6a9963ce4f085b3258a = L.marker(
+                [25.0506448, 121.2917322],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_7fabcb497246cd63ac8b305bb875247c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_24009674ad42c07454fcd5c2ce6053e9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_57dddd09d96d999374e98739c44eddbf = $(`<div id="html_57dddd09d96d999374e98739c44eddbf" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>世界先進積體電路</b></h4>                 <h5><a href="https://www.104.com.tw/job/71bl7" target="_blank">VIS250017-薄膜設備助理工程師(桃園廠)｜世界先進積體電路｜桃園市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 35000</p>                 <p>📍 <b>地點:</b> 桃園市蘆竹區</p>                 <p>🛠 <b>技能:</b> ['設備保養', 'PM作業', '5S管理', '真空測漏', '傳輸檢查', 'Monitor Data']</p>             </div>             </div>`)[0];
+                popup_24009674ad42c07454fcd5c2ce6053e9.setContent(html_57dddd09d96d999374e98739c44eddbf);
+            
+        
+
+        marker_04e7eb8a3533b6a9963ce4f085b3258a.bindPopup(popup_24009674ad42c07454fcd5c2ce6053e9)
+        ;
+
+        
+    
+    
+            marker_04e7eb8a3533b6a9963ce4f085b3258a.bindTooltip(
+                `<div>
+                     世界先進積體電路 - 35000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_04e7eb8a3533b6a9963ce4f085b3258a.setIcon(icon_7fabcb497246cd63ac8b305bb875247c);
+            
+    
+            var marker_7534d80abac978ff1f89a4a15557ef0a = L.marker(
+                [25.0498852, 121.5772719],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_9f7fb45006917b77d66ee28d096c4bb0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6063f26f63d638f11106a1c866921d1d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0b51e30e106b40edf84c1397c4fcc366 = $(`<div id="html_0b51e30e106b40edf84c1397c4fcc366" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>Gogoro Taiwan Limited_睿能創意</b></h4>                 <h5><a href="https://www.104.com.tw/job/8nvjc" target="_blank">Finance_Corporate FP&A Analyst｜Gogoro Taiwan Limited_睿能創意｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市松山區</p>                 <p>🛠 <b>技能:</b> ['Financial Modeling', 'Scenario Analysis', 'FP&A', 'Stakeholder Management', 'Cross-Functional Collaboration']</p>             </div>             </div>`)[0];
+                popup_6063f26f63d638f11106a1c866921d1d.setContent(html_0b51e30e106b40edf84c1397c4fcc366);
+            
+        
+
+        marker_7534d80abac978ff1f89a4a15557ef0a.bindPopup(popup_6063f26f63d638f11106a1c866921d1d)
+        ;
+
+        
+    
+    
+            marker_7534d80abac978ff1f89a4a15557ef0a.bindTooltip(
+                `<div>
+                     Gogoro Taiwan Limited_睿能創意 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7534d80abac978ff1f89a4a15557ef0a.setIcon(icon_9f7fb45006917b77d66ee28d096c4bb0);
+            
+    
+            var marker_da5e778ce7849a1d3f2435ff7b1714d2 = L.marker(
+                [22.7283255, 120.3262434],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_75c269e02561f3f7f69521419d8b93d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_075a5d795a3c13357ee72108e786057e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a98569f3df2916cab605524a22a394e7 = $(`<div id="html_a98569f3df2916cab605524a22a394e7" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>李長榮化學工業</b></h4>                 <h5><a href="https://www.104.com.tw/job/4jao3" target="_blank">Data Scientist(資料科學家/AI 工程師)｜李長榮化學工業｜高雄市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 高雄市楠梓區</p>                 <p>🛠 <b>技能:</b> ['數據挖掘', '機器學習', '深度學習', '最佳化技術', '智慧製造', '即時預測模型', 'Generative AI', '多模態模型']</p>             </div>             </div>`)[0];
+                popup_075a5d795a3c13357ee72108e786057e.setContent(html_a98569f3df2916cab605524a22a394e7);
+            
+        
+
+        marker_da5e778ce7849a1d3f2435ff7b1714d2.bindPopup(popup_075a5d795a3c13357ee72108e786057e)
+        ;
+
+        
+    
+    
+            marker_da5e778ce7849a1d3f2435ff7b1714d2.bindTooltip(
+                `<div>
+                     李長榮化學工業 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_da5e778ce7849a1d3f2435ff7b1714d2.setIcon(icon_75c269e02561f3f7f69521419d8b93d7);
+            
+    
+            var marker_22564082a07319ad8b098876d10679fc = L.marker(
+                [25.0498852, 121.5772719],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_36dc97fbabedcd17f4f6b1af4dc92f4c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ce4ed1095d7b4eebcf5f3ee99d466485 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ec0c6d75ebcb7e8bd600825ee87eeb45 = $(`<div id="html_ec0c6d75ebcb7e8bd600825ee87eeb45" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>亞虎科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8anmk" target="_blank">數據分析師/資料科學家｜亞虎科技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 80000</p>                 <p>📍 <b>地點:</b> 台北市松山區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'AWS', '機器學習', '深度學習', '數據可視化']</p>             </div>             </div>`)[0];
+                popup_ce4ed1095d7b4eebcf5f3ee99d466485.setContent(html_ec0c6d75ebcb7e8bd600825ee87eeb45);
+            
+        
+
+        marker_22564082a07319ad8b098876d10679fc.bindPopup(popup_ce4ed1095d7b4eebcf5f3ee99d466485)
+        ;
+
+        
+    
+    
+            marker_22564082a07319ad8b098876d10679fc.bindTooltip(
+                `<div>
+                     亞虎科技 - 80000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_22564082a07319ad8b098876d10679fc.setIcon(icon_36dc97fbabedcd17f4f6b1af4dc92f4c);
+            
+    
+            var marker_7b80991f6d596c91ae07d6db1ccdcf59 = L.marker(
+                [22.6270943, 120.3627723],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_0a3b9e1b97c7b5aa7af3a5c91b6c9ff2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_49491c467fad5e007297041df4085c20 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4c5e2a6b6c2c42de1f40c18d3b2092df = $(`<div id="html_4c5e2a6b6c2c42de1f40c18d3b2092df" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>怡良電機</b></h4>                 <h5><a href="https://www.104.com.tw/job/7eqtg" target="_blank">Computer Vision Data Scientist｜怡良電機｜高雄市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 高雄市鳳山區</p>                 <p>🛠 <b>技能:</b> ['Python', 'Computer Vision', 'Machine Learning', 'Robotics', 'Algorithm Development', 'TensorFlow/PyTorch', 'Data Analysis', 'Deep Learning', 'C++/CUDA', 'ROS']</p>             </div>             </div>`)[0];
+                popup_49491c467fad5e007297041df4085c20.setContent(html_4c5e2a6b6c2c42de1f40c18d3b2092df);
+            
+        
+
+        marker_7b80991f6d596c91ae07d6db1ccdcf59.bindPopup(popup_49491c467fad5e007297041df4085c20)
+        ;
+
+        
+    
+    
+            marker_7b80991f6d596c91ae07d6db1ccdcf59.bindTooltip(
+                `<div>
+                     怡良電機 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7b80991f6d596c91ae07d6db1ccdcf59.setIcon(icon_0a3b9e1b97c7b5aa7af3a5c91b6c9ff2);
+            
+    
+            var marker_766654b91fbce454d22ec6c7af54484f = L.marker(
+                [24.163162, 120.6478282],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_3132376aa9082c5e1a94d2b5a8d31858 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f75fbe66429144250fa7d2a1280e4b6b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ece6bce74720fec63dc01eb36f9e591c = $(`<div id="html_ece6bce74720fec63dc01eb36f9e591c" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>台灣美光(台灣美光晶圓科技/台灣美光記憶體/美商美光亞太科技)</b></h4>                 <h5><a href="https://www.104.com.tw/job/8w8rn" target="_blank">【SMAI】DATA SCIENTIST, SMAI GLOBAL OI｜台灣美光(台灣美光晶圓科技/台灣美光記憶體/美商美光亞太科技)｜台中市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> 台中市</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'AWS', 'Agile', 'Data Analytics', 'Data Visualization', 'Wafer Mapping', 'Reporting Tools']</p>             </div>             </div>`)[0];
+                popup_f75fbe66429144250fa7d2a1280e4b6b.setContent(html_ece6bce74720fec63dc01eb36f9e591c);
+            
+        
+
+        marker_766654b91fbce454d22ec6c7af54484f.bindPopup(popup_f75fbe66429144250fa7d2a1280e4b6b)
+        ;
+
+        
+    
+    
+            marker_766654b91fbce454d22ec6c7af54484f.bindTooltip(
+                `<div>
+                     台灣美光(台灣美光晶圓科技/台灣美光記憶體/美商美光亞太科技) - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_766654b91fbce454d22ec6c7af54484f.setIcon(icon_3132376aa9082c5e1a94d2b5a8d31858);
+            
+    
+            var marker_9ff3c8149c2bd4692c785332ec851146 = L.marker(
+                [25.132419, 121.501379],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_aef0b0de65e160f08f72180369e04a82 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e2fd9af75283915eb290688357ab335e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b0945342a5a5405520881842e35a372c = $(`<div id="html_b0945342a5a5405520881842e35a372c" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>華碩電腦</b></h4>                 <h5><a href="https://www.104.com.tw/job/731jy" target="_blank">RD20463 Data Scientist (AI)｜華碩電腦｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市北投區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'AWS', 'Machine Learning', 'Deep Learning', 'Time Series Forecasting', 'CRM Systems', 'Prompt Engineering', 'Data Pipeline Automation']</p>             </div>             </div>`)[0];
+                popup_e2fd9af75283915eb290688357ab335e.setContent(html_b0945342a5a5405520881842e35a372c);
+            
+        
+
+        marker_9ff3c8149c2bd4692c785332ec851146.bindPopup(popup_e2fd9af75283915eb290688357ab335e)
+        ;
+
+        
+    
+    
+            marker_9ff3c8149c2bd4692c785332ec851146.bindTooltip(
+                `<div>
+                     華碩電腦 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9ff3c8149c2bd4692c785332ec851146.setIcon(icon_aef0b0de65e160f08f72180369e04a82);
+            
+    
+            var marker_cafa11450229e2084b8ecf1cb60e00fb = L.marker(
+                [24.900599, 121.046839],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_9cd2ad6ac9e3abb2a9b66f0c32c76a61 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c690385eae141e3fa3ec2b43bfca1afa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_40df5fac1c8c093de8094fb702fa43a1 = $(`<div id="html_40df5fac1c8c093de8094fb702fa43a1" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>新普科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8sv6x" target="_blank">GSC22 AI技術主任-DS (Data Scientist)｜新普科技｜新竹縣－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新竹縣湖口鄉</p>                 <p>🛠 <b>技能:</b> ['Python', '機器學習', '數據分析', 'SQL', '模型評估']</p>             </div>             </div>`)[0];
+                popup_c690385eae141e3fa3ec2b43bfca1afa.setContent(html_40df5fac1c8c093de8094fb702fa43a1);
+            
+        
+
+        marker_cafa11450229e2084b8ecf1cb60e00fb.bindPopup(popup_c690385eae141e3fa3ec2b43bfca1afa)
+        ;
+
+        
+    
+    
+            marker_cafa11450229e2084b8ecf1cb60e00fb.bindTooltip(
+                `<div>
+                     新普科技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cafa11450229e2084b8ecf1cb60e00fb.setIcon(icon_9cd2ad6ac9e3abb2a9b66f0c32c76a61);
+            
+    
+            var marker_f3e08e30fc036b93d28a8018b86c52cb = L.marker(
+                [24.839682, 121.0040779],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_6704a34c1dae3b5de902517c934a47e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0d6da8d6307d8462a46dc0574be2e20c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_52253e6b6abd8c57c5614fa90de2460f = $(`<div id="html_52253e6b6abd8c57c5614fa90de2460f" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>新加坡商星智科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8ivcu" target="_blank">Firmware Engineer/ 韌體工程師 (Junior/ Senior/ Manager)｜新加坡商星智科技｜新竹縣－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新竹縣竹北市</p>                 <p>🛠 <b>技能:</b> ['Embedded CPU', 'RTOS', 'IP Verification', 'C', 'C++', 'FPGA', 'AI Accelerator']</p>             </div>             </div>`)[0];
+                popup_0d6da8d6307d8462a46dc0574be2e20c.setContent(html_52253e6b6abd8c57c5614fa90de2460f);
+            
+        
+
+        marker_f3e08e30fc036b93d28a8018b86c52cb.bindPopup(popup_0d6da8d6307d8462a46dc0574be2e20c)
+        ;
+
+        
+    
+    
+            marker_f3e08e30fc036b93d28a8018b86c52cb.bindTooltip(
+                `<div>
+                     新加坡商星智科技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f3e08e30fc036b93d28a8018b86c52cb.setIcon(icon_6704a34c1dae3b5de902517c934a47e1);
+            
+    
+            var marker_6231b53b021d6dfc3e9c94885ee64c0b = L.marker(
+                [24.781719, 121.0209037],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_04db4632c085066ba8ffcbdd8d678d8b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c45fd7f83f40b68ed7ba45438c927760 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6c7a48d3b897251ef546fce04ff49329 = $(`<div id="html_6c7a48d3b897251ef546fce04ff49329" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>世界先進積體電路</b></h4>                 <h5><a href="https://www.104.com.tw/job/8twhj" target="_blank">VIS250067-【2026研發替代役RDSS】數據平台開發工程師(新竹廠)｜世界先進積體電路｜新竹市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新竹市新竹科學園區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'AWS', 'RPA', 'BI']</p>             </div>             </div>`)[0];
+                popup_c45fd7f83f40b68ed7ba45438c927760.setContent(html_6c7a48d3b897251ef546fce04ff49329);
+            
+        
+
+        marker_6231b53b021d6dfc3e9c94885ee64c0b.bindPopup(popup_c45fd7f83f40b68ed7ba45438c927760)
+        ;
+
+        
+    
+    
+            marker_6231b53b021d6dfc3e9c94885ee64c0b.bindTooltip(
+                `<div>
+                     世界先進積體電路 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6231b53b021d6dfc3e9c94885ee64c0b.setIcon(icon_04db4632c085066ba8ffcbdd8d678d8b);
+            
+    
+            var marker_be3f08fa3377613737ba81d0b04ceb99 = L.marker(
+                [25.082743, 121.438156],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_ca8a2cdbe5dec428f344386ed7c5e572 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6763c335dead5261ca73f5f8b9c2fe4e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d9141769dec06010465d036c144a4205 = $(`<div id="html_d9141769dec06010465d036c144a4205" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>汎球生物科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8wkdd" target="_blank">Oncology Associate Scientist (腫瘤副研究員)｜汎球生物科技｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新北市五股區</p>                 <p>🛠 <b>技能:</b> ['cell culture', 'lenti/retro infection', 'virus production', 'RT-qPCR', 'western blot', 'FACS', 'mouse in vivo oncology assays', 'tumor implantation', 'biosample collection', 'project management', 'English technical writing']</p>             </div>             </div>`)[0];
+                popup_6763c335dead5261ca73f5f8b9c2fe4e.setContent(html_d9141769dec06010465d036c144a4205);
+            
+        
+
+        marker_be3f08fa3377613737ba81d0b04ceb99.bindPopup(popup_6763c335dead5261ca73f5f8b9c2fe4e)
+        ;
+
+        
+    
+    
+            marker_be3f08fa3377613737ba81d0b04ceb99.bindTooltip(
+                `<div>
+                     汎球生物科技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_be3f08fa3377613737ba81d0b04ceb99.setIcon(icon_ca8a2cdbe5dec428f344386ed7c5e572);
+            
+    
+            var marker_7e2e4a4a0549bf882f6cb7e7d49b4788 = L.marker(
+                [25.0643611, 121.533468],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_d7833a4e25d69c1163e4d8baf3f1150a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9bd8d97f14b8052570a9d430247c7b45 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cb9354f277f5ccb9f6c179988ab80a44 = $(`<div id="html_cb9354f277f5ccb9f6c179988ab80a44" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>大數據</b></h4>                 <h5><a href="https://www.104.com.tw/job/5o7vg" target="_blank">數據工程師/Data Engineer｜大數據｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市中山區</p>                 <p>🛠 <b>技能:</b> ['Python', 'HTML', 'Git', 'Linux', 'Docker', 'Scrapy', 'Puppeteer', 'Selenium', 'Jenkins', 'GitLab CI', 'Docker Swarm', 'Kubernetes', 'RabbitMQ', 'Kafka']</p>             </div>             </div>`)[0];
+                popup_9bd8d97f14b8052570a9d430247c7b45.setContent(html_cb9354f277f5ccb9f6c179988ab80a44);
+            
+        
+
+        marker_7e2e4a4a0549bf882f6cb7e7d49b4788.bindPopup(popup_9bd8d97f14b8052570a9d430247c7b45)
+        ;
+
+        
+    
+    
+            marker_7e2e4a4a0549bf882f6cb7e7d49b4788.bindTooltip(
+                `<div>
+                     大數據 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7e2e4a4a0549bf882f6cb7e7d49b4788.setIcon(icon_d7833a4e25d69c1163e4d8baf3f1150a);
+            
+    
+            var marker_47bdc20148be4adccc31c15dc0929758 = L.marker(
+                [25.0498852, 121.5772719],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_4bbe0b1fcd424180522639975b9b1d99 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_083656d5a2bc7576df51693adc7b0150 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c0f4a7630811ef35fb852929f749b76e = $(`<div id="html_c0f4a7630811ef35fb852929f749b76e" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>YCM Products CO., LTD._優克美科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/79idb" target="_blank">Machine Learning Scientist, LLM (intern/graduate) - Taipei｜YCM Products CO., LTD._優克美科技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 70000</p>                 <p>📍 <b>地點:</b> 台北市松山區</p>                 <p>🛠 <b>技能:</b> ['Python', '機器學習', '深度學習', '自然語言處理', '模型部署', '實驗設計']</p>             </div>             </div>`)[0];
+                popup_083656d5a2bc7576df51693adc7b0150.setContent(html_c0f4a7630811ef35fb852929f749b76e);
+            
+        
+
+        marker_47bdc20148be4adccc31c15dc0929758.bindPopup(popup_083656d5a2bc7576df51693adc7b0150)
+        ;
+
+        
+    
+    
+            marker_47bdc20148be4adccc31c15dc0929758.bindTooltip(
+                `<div>
+                     YCM Products CO., LTD._優克美科技 - 70000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47bdc20148be4adccc31c15dc0929758.setIcon(icon_4bbe0b1fcd424180522639975b9b1d99);
+            
+    
+            var marker_0ef528054339675ce4934f41ff8584c1 = L.marker(
+                [25.0333448, 121.5668963],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_04040756b2392e526543479e85fe20fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_be1cbe8b500c3774f682a69068f9b2bd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6df8d3a16b680f9921bd44e317a71296 = $(`<div id="html_6df8d3a16b680f9921bd44e317a71296" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>台灣麥德美</b></h4>                 <h5><a href="https://www.104.com.tw/job/8nidb" target="_blank">Senior Scientist, Electroplating (Hsinchu ChuTung Office)｜台灣麥德美｜新竹縣－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> 台北市信義區</p>                 <p>🛠 <b>技能:</b> ['Electroplating Chemistry', 'Electrochemical Testing', 'Colloidal Chemistry', 'Complexation Chemistry', 'Cyclic Voltammetry', 'Formulation Development', 'Technical Writing', 'English Communication']</p>             </div>             </div>`)[0];
+                popup_be1cbe8b500c3774f682a69068f9b2bd.setContent(html_6df8d3a16b680f9921bd44e317a71296);
+            
+        
+
+        marker_0ef528054339675ce4934f41ff8584c1.bindPopup(popup_be1cbe8b500c3774f682a69068f9b2bd)
+        ;
+
+        
+    
+    
+            marker_0ef528054339675ce4934f41ff8584c1.bindTooltip(
+                `<div>
+                     台灣麥德美 - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0ef528054339675ce4934f41ff8584c1.setIcon(icon_04040756b2392e526543479e85fe20fc);
+            
+    
+            var marker_014d7b3e52eec20b2d3cd4c972554d58 = L.marker(
+                [25.0333448, 121.5668963],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_e71a0123cf1424be0fd65d195adb1a67 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_27a1de3c73118c7f97d175b364f29f0c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a27b6c1ff8bd174eed1a31307b501233 = $(`<div id="html_a27b6c1ff8bd174eed1a31307b501233" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>(總公司)南山人壽保險</b></h4>                 <h5><a href="https://www.104.com.tw/job/8u93b" target="_blank">資料科學家_(創新發展處)｜(總公司)南山人壽保險｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市信義區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'AWS', 'AI模型', 'LLM', 'MLOps', '數據分析', '機器學習', '深度學習']</p>             </div>             </div>`)[0];
+                popup_27a1de3c73118c7f97d175b364f29f0c.setContent(html_a27b6c1ff8bd174eed1a31307b501233);
+            
+        
+
+        marker_014d7b3e52eec20b2d3cd4c972554d58.bindPopup(popup_27a1de3c73118c7f97d175b364f29f0c)
+        ;
+
+        
+    
+    
+            marker_014d7b3e52eec20b2d3cd4c972554d58.bindTooltip(
+                `<div>
+                     (總公司)南山人壽保險 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_014d7b3e52eec20b2d3cd4c972554d58.setIcon(icon_e71a0123cf1424be0fd65d195adb1a67);
+            
+    
+            var marker_0c2301f268ffd317d4f2803f2fc45055 = L.marker(
+                [25.082743, 121.438156],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_5d9285d3440b9a2fb4a20e2b0f03d955 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e821d3eb5009a8886cf27c3764891ec3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8cff3547f0900ed3312b52847fbb7846 = $(`<div id="html_8cff3547f0900ed3312b52847fbb7846" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>鈊象電子</b></h4>                 <h5><a href="https://www.104.com.tw/job/8hao1" target="_blank">資料科學家｜鈊象電子｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新北市五股區</p>                 <p>🛠 <b>技能:</b> ['Python', '數據分析', 'AI模型開發', '機器學習']</p>             </div>             </div>`)[0];
+                popup_e821d3eb5009a8886cf27c3764891ec3.setContent(html_8cff3547f0900ed3312b52847fbb7846);
+            
+        
+
+        marker_0c2301f268ffd317d4f2803f2fc45055.bindPopup(popup_e821d3eb5009a8886cf27c3764891ec3)
+        ;
+
+        
+    
+    
+            marker_0c2301f268ffd317d4f2803f2fc45055.bindTooltip(
+                `<div>
+                     鈊象電子 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0c2301f268ffd317d4f2803f2fc45055.setIcon(icon_5d9285d3440b9a2fb4a20e2b0f03d955);
+            
+    
+            var marker_5c806fad09be9306f3e8a03c8cf683d0 = L.marker(
+                [48.9940065, 18.2300409],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_07aa708e2c0f8a99ffeb6b9cd6be1c8b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1473bd406030fa34a9253bcbac2e1cce = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e73fdf9d865ef6d9708f89dce600c93a = $(`<div id="html_e73fdf9d865ef6d9708f89dce600c93a" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>Envalior_太洋尼龍</b></h4>                 <h5><a href="https://www.104.com.tw/job/8t5ps" target="_blank">QSHE Manager｜Envalior_太洋尼龍｜高雄市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> Error</p>                 <p>🛠 <b>技能:</b> []</p>             </div>             </div>`)[0];
+                popup_1473bd406030fa34a9253bcbac2e1cce.setContent(html_e73fdf9d865ef6d9708f89dce600c93a);
+            
+        
+
+        marker_5c806fad09be9306f3e8a03c8cf683d0.bindPopup(popup_1473bd406030fa34a9253bcbac2e1cce)
+        ;
+
+        
+    
+    
+            marker_5c806fad09be9306f3e8a03c8cf683d0.bindTooltip(
+                `<div>
+                     Envalior_太洋尼龍 - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5c806fad09be9306f3e8a03c8cf683d0.setIcon(icon_07aa708e2c0f8a99ffeb6b9cd6be1c8b);
+            
+    
+            var marker_687299ce2213077e0ecf018084ce041f = L.marker(
+                [24.900599, 121.046839],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_f46a1cbdf12f2fe9d7ddc34411f4af40 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad336aeecbfff7f5aa617d00688f3a74 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_460b7e71fdbc634bafe5935ccc695cfb = $(`<div id="html_460b7e71fdbc634bafe5935ccc695cfb" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>健喬信元醫藥生技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8qhvn" target="_blank">ED11406 Senior Scientist _FRD｜健喬信元醫藥生技｜新竹縣－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新竹縣湖口鄉</p>                 <p>🛠 <b>技能:</b> ['品質設計(QbD)', '實驗設計(DOE)', 'cGMP', 'ICH法規', '藥物配方開發', '技術移轉', '製程最佳化']</p>             </div>             </div>`)[0];
+                popup_ad336aeecbfff7f5aa617d00688f3a74.setContent(html_460b7e71fdbc634bafe5935ccc695cfb);
+            
+        
+
+        marker_687299ce2213077e0ecf018084ce041f.bindPopup(popup_ad336aeecbfff7f5aa617d00688f3a74)
+        ;
+
+        
+    
+    
+            marker_687299ce2213077e0ecf018084ce041f.bindTooltip(
+                `<div>
+                     健喬信元醫藥生技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_687299ce2213077e0ecf018084ce041f.setIcon(icon_f46a1cbdf12f2fe9d7ddc34411f4af40);
+            
+    
+            var marker_aa39fe7a101fccd0f5c6dcb517ec03c3 = L.marker(
+                [25.0545779, 121.6065999],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_43e16d56a4a0908adb1abfdc66071dad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ecd18ca8e2fd21d00d04815402c9c3a3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_aaa1ef96318f471cbd210e551f87033b = $(`<div id="html_aaa1ef96318f471cbd210e551f87033b" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>宏泰生物技術</b></h4>                 <h5><a href="https://www.104.com.tw/job/8uk75" target="_blank">Protein Purification Development Scientist / Associate Scientist｜宏泰生物技術｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市南港區</p>                 <p>🛠 <b>技能:</b> ['HPLC', 'UPLC', 'CE-SDS', 'cIEF', 'ELISA', 'Design of Experiments (DoE)', 'Chromatography', 'TFF', 'Viral Filtration']</p>             </div>             </div>`)[0];
+                popup_ecd18ca8e2fd21d00d04815402c9c3a3.setContent(html_aaa1ef96318f471cbd210e551f87033b);
+            
+        
+
+        marker_aa39fe7a101fccd0f5c6dcb517ec03c3.bindPopup(popup_ecd18ca8e2fd21d00d04815402c9c3a3)
+        ;
+
+        
+    
+    
+            marker_aa39fe7a101fccd0f5c6dcb517ec03c3.bindTooltip(
+                `<div>
+                     宏泰生物技術 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_aa39fe7a101fccd0f5c6dcb517ec03c3.setIcon(icon_43e16d56a4a0908adb1abfdc66071dad);
+            
+    
+            var marker_0b1999758f5da16c0e2803ddd94b3ae5 = L.marker(
+                [25.065986, 121.515514],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_f5d3dd8354c3a0bda3b35a93845ae50d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cf25c1e3b11e3a7d5762004b4acd267a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9b605683e7e185b5187d225f3afabec7 = $(`<div id="html_9b605683e7e185b5187d225f3afabec7" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>樺鼎商業資訊</b></h4>                 <h5><a href="https://www.104.com.tw/job/8wbtc" target="_blank">Data Consultant｜樺鼎商業資訊｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市大同區</p>                 <p>🛠 <b>技能:</b> ['Data Fabric', 'Denodo', 'Data Security', 'DAM+', 'Data Visualization', 'BI Tools', 'IBP Consulting']</p>             </div>             </div>`)[0];
+                popup_cf25c1e3b11e3a7d5762004b4acd267a.setContent(html_9b605683e7e185b5187d225f3afabec7);
+            
+        
+
+        marker_0b1999758f5da16c0e2803ddd94b3ae5.bindPopup(popup_cf25c1e3b11e3a7d5762004b4acd267a)
+        ;
+
+        
+    
+    
+            marker_0b1999758f5da16c0e2803ddd94b3ae5.bindTooltip(
+                `<div>
+                     樺鼎商業資訊 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0b1999758f5da16c0e2803ddd94b3ae5.setIcon(icon_f5d3dd8354c3a0bda3b35a93845ae50d);
+            
+    
+            var marker_38f4a32fa9c72c4e82058cac58ed80b6 = L.marker(
+                [25.0333448, 121.5668963],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_101083624ebc0869b3ec71ea50c49c42 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cfc3ebc9cac28b2fc52e1b4a1df4a64f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4589c6bed30b70b088a2603d0c710557 = $(`<div id="html_4589c6bed30b70b088a2603d0c710557" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>香港商香港球鞋團隊</b></h4>                 <h5><a href="https://www.104.com.tw/job/8wswc" target="_blank">Web Crawling & Data Engineer 爬蟲暨資料工程師｜香港商香港球鞋團隊｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> 台北市信義區</p>                 <p>🛠 <b>技能:</b> ['Python', 'Django', 'Django REST Framework', 'ORM', 'Celery', 'Redis', '分佈式系統', '非同步處理', '容器化', '雲端部署']</p>             </div>             </div>`)[0];
+                popup_cfc3ebc9cac28b2fc52e1b4a1df4a64f.setContent(html_4589c6bed30b70b088a2603d0c710557);
+            
+        
+
+        marker_38f4a32fa9c72c4e82058cac58ed80b6.bindPopup(popup_cfc3ebc9cac28b2fc52e1b4a1df4a64f)
+        ;
+
+        
+    
+    
+            marker_38f4a32fa9c72c4e82058cac58ed80b6.bindTooltip(
+                `<div>
+                     香港商香港球鞋團隊 - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_38f4a32fa9c72c4e82058cac58ed80b6.setIcon(icon_101083624ebc0869b3ec71ea50c49c42);
+            
+    
+            var marker_9b7850ecb601390e0e066d60a79149d6 = L.marker(
+                [25.069664, 121.5889983],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_132288fff938e9560d7afe3551bb9e9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_51a5048c8fad7e0fecc9a85a92a0a3eb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8cfe590fd69ab129929c8880a299e7f5 = $(`<div id="html_8cfe590fd69ab129929c8880a299e7f5" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>漢康生技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8m285" target="_blank">Research Scientist/Senior scientist & Project Leader (研究員/資深研究員暨研發專案副經理/經理)｜漢康生技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市內湖區</p>                 <p>🛠 <b>技能:</b> ['Biologics Development', 'Drug Target Selection', 'Research Planning', 'Experimental Execution', 'Team Leadership', 'Regulatory Documentation', 'Grant Applications', 'Data Publication']</p>             </div>             </div>`)[0];
+                popup_51a5048c8fad7e0fecc9a85a92a0a3eb.setContent(html_8cfe590fd69ab129929c8880a299e7f5);
+            
+        
+
+        marker_9b7850ecb601390e0e066d60a79149d6.bindPopup(popup_51a5048c8fad7e0fecc9a85a92a0a3eb)
+        ;
+
+        
+    
+    
+            marker_9b7850ecb601390e0e066d60a79149d6.bindTooltip(
+                `<div>
+                     漢康生技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9b7850ecb601390e0e066d60a79149d6.setIcon(icon_132288fff938e9560d7afe3551bb9e9d);
+            
+    
+            var marker_39649489a7225a124e21c24223091ae5 = L.marker(
+                [25.0643611, 121.533468],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_5c60d43a37ab027d07d32f7e48651fb4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e46127e82ca1fd0a58baaef24cded44d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0e9486e847d358df204e6320fe5b995d = $(`<div id="html_0e9486e847d358df204e6320fe5b995d" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>九天資產管理</b></h4>                 <h5><a href="https://www.104.com.tw/job/8tfmd" target="_blank">Proptech/Fintech資料科學家/AI 機器學習工程師｜九天資產管理｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 75000</p>                 <p>📍 <b>地點:</b> 台北市中山區</p>                 <p>🛠 <b>技能:</b> ['Python', 'Pandas', 'Django', 'API開發', 'AI', '機器學習', 'LLM', 'RAG', 'NLP', 'Docker', 'Azure', 'ReactJS', 'HTML5', 'CSS3', 'JavaScript', 'Redux', 'Linux', 'Git']</p>             </div>             </div>`)[0];
+                popup_e46127e82ca1fd0a58baaef24cded44d.setContent(html_0e9486e847d358df204e6320fe5b995d);
+            
+        
+
+        marker_39649489a7225a124e21c24223091ae5.bindPopup(popup_e46127e82ca1fd0a58baaef24cded44d)
+        ;
+
+        
+    
+    
+            marker_39649489a7225a124e21c24223091ae5.bindTooltip(
+                `<div>
+                     九天資產管理 - 75000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_39649489a7225a124e21c24223091ae5.setIcon(icon_5c60d43a37ab027d07d32f7e48651fb4);
+            
+    
+            var marker_9714001e9f445a2ad1f53ab55e78d695 = L.marker(
+                [24.999397, 121.49898],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_0d6577b90da7a7b4e198676607f897cb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a9cb0c97dbaa6fd76a8dfe343fbab15f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_161527366b2ab45128b21a2d34d89127 = $(`<div id="html_161527366b2ab45128b21a2d34d89127" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>貿聯國際</b></h4>                 <h5><a href="https://www.104.com.tw/job/7bl0d" target="_blank">AI/Big Data工程師(DTO)-Machine Learning Engineer｜貿聯國際｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新北市中和區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'AWS', 'Databricks']</p>             </div>             </div>`)[0];
+                popup_a9cb0c97dbaa6fd76a8dfe343fbab15f.setContent(html_161527366b2ab45128b21a2d34d89127);
+            
+        
+
+        marker_9714001e9f445a2ad1f53ab55e78d695.bindPopup(popup_a9cb0c97dbaa6fd76a8dfe343fbab15f)
+        ;
+
+        
+    
+    
+            marker_9714001e9f445a2ad1f53ab55e78d695.bindTooltip(
+                `<div>
+                     貿聯國際 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9714001e9f445a2ad1f53ab55e78d695.setIcon(icon_0d6577b90da7a7b4e198676607f897cb);
+            
+    
+            var marker_e22a7370321a6b70169996ab16b064ab = L.marker(
+                [25.0643611, 121.533468],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_34ee778a85611cdd6c54c2b97c15d70c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0857247893f1e88e2e2b970ce8b820ba = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5d521bc5e831307fd383b0300fe3b0e8 = $(`<div id="html_5d521bc5e831307fd383b0300fe3b0e8" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>易可思科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8n5yu" target="_blank">資料分析師｜易可思科技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市中山區</p>                 <p>🛠 <b>技能:</b> ['Python']</p>             </div>             </div>`)[0];
+                popup_0857247893f1e88e2e2b970ce8b820ba.setContent(html_5d521bc5e831307fd383b0300fe3b0e8);
+            
+        
+
+        marker_e22a7370321a6b70169996ab16b064ab.bindPopup(popup_0857247893f1e88e2e2b970ce8b820ba)
+        ;
+
+        
+    
+    
+            marker_e22a7370321a6b70169996ab16b064ab.bindTooltip(
+                `<div>
+                     易可思科技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e22a7370321a6b70169996ab16b064ab.setIcon(icon_34ee778a85611cdd6c54c2b97c15d70c);
+            
+    
+            var marker_8de5561b6e4f2cc27d0737891d5e8203 = L.marker(
+                [25.0333448, 121.5668963],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_85c932eeb3951b921d236f9dfbffc9b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4955b5cc128749734954c77439f116c2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5eba6eacbdb253c9b75c1320fe811e32 = $(`<div id="html_5eba6eacbdb253c9b75c1320fe811e32" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>萬寶華企業管理顧問</b></h4>                 <h5><a href="https://www.104.com.tw/job/8wldb" target="_blank">外商網際網路服務業<入口網站、電商>Data Engineer – Google Cloud Platform (GCP)<派遣職>105IW｜萬寶華企業管理顧問｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市信義區</p>                 <p>🛠 <b>技能:</b> ['GCP', 'BigQuery', 'Dataflow', 'Apache Beam', 'Pub/Sub', 'Dataproc', 'Cloud Composer', 'Airflow', 'ETL', 'ELT', 'Data Lakes', 'Workflow Orchestration', 'API Integration', 'CI/CD', 'Git', 'Terraform', 'Cloud Build', 'Kafka', 'Real-time Data Streaming', 'Data Modeling', 'Feature Stores', 'Data Marts', 'Data Governance']</p>             </div>             </div>`)[0];
+                popup_4955b5cc128749734954c77439f116c2.setContent(html_5eba6eacbdb253c9b75c1320fe811e32);
+            
+        
+
+        marker_8de5561b6e4f2cc27d0737891d5e8203.bindPopup(popup_4955b5cc128749734954c77439f116c2)
+        ;
+
+        
+    
+    
+            marker_8de5561b6e4f2cc27d0737891d5e8203.bindTooltip(
+                `<div>
+                     萬寶華企業管理顧問 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8de5561b6e4f2cc27d0737891d5e8203.setIcon(icon_85c932eeb3951b921d236f9dfbffc9b0);
+            
+    
+            var marker_362736e85e3e8ffb40926894a5721e5f = L.marker(
+                [24.68374, 120.8734318],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_96ba134d0daf935a9f08dd856a22b012 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6694f6bdeee2d7f2891fff82a207e726 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_64b59e383b1ee36125524440397f216a = $(`<div id="html_64b59e383b1ee36125524440397f216a" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>科傳服務</b></h4>                 <h5><a href="https://www.104.com.tw/job/8uhku" target="_blank">機器學習 / 深度學習 / AI影像分析工程師｜科傳服務｜苗栗縣－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 50000</p>                 <p>📍 <b>地點:</b> 苗栗縣竹南鎮</p>                 <p>🛠 <b>技能:</b> ['Python', 'PyTorch', 'TensorFlow', 'OpenCV', 'CNN', 'Transformer', '深度學習模型優化', 'EDA']</p>             </div>             </div>`)[0];
+                popup_6694f6bdeee2d7f2891fff82a207e726.setContent(html_64b59e383b1ee36125524440397f216a);
+            
+        
+
+        marker_362736e85e3e8ffb40926894a5721e5f.bindPopup(popup_6694f6bdeee2d7f2891fff82a207e726)
+        ;
+
+        
+    
+    
+            marker_362736e85e3e8ffb40926894a5721e5f.bindTooltip(
+                `<div>
+                     科傳服務 - 50000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_362736e85e3e8ffb40926894a5721e5f.setIcon(icon_96ba134d0daf935a9f08dd856a22b012);
+            
+    
+            var marker_470bb669035b9aebc9ccf849db87ae1c = L.marker(
+                [13.7524938, 100.4935089],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_700a76964befcdb239d31545bf642478 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_16bb722d6cba917071acc5cf2265e9ba = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a7a7f2f59614020cdec20d93d2d2bc31 = $(`<div id="html_a7a7f2f59614020cdec20d93d2d2bc31" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>FPT_艾福提資訊</b></h4>                 <h5><a href="https://www.104.com.tw/job/8syk8" target="_blank">Cheif of AI｜FPT_艾福提資訊｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> 未提供</p>                 <p>🛠 <b>技能:</b> ['機器學習', '自然語言處理', '電腦視覺', '預測分析']</p>             </div>             </div>`)[0];
+                popup_16bb722d6cba917071acc5cf2265e9ba.setContent(html_a7a7f2f59614020cdec20d93d2d2bc31);
+            
+        
+
+        marker_470bb669035b9aebc9ccf849db87ae1c.bindPopup(popup_16bb722d6cba917071acc5cf2265e9ba)
+        ;
+
+        
+    
+    
+            marker_470bb669035b9aebc9ccf849db87ae1c.bindTooltip(
+                `<div>
+                     FPT_艾福提資訊 - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_470bb669035b9aebc9ccf849db87ae1c.setIcon(icon_700a76964befcdb239d31545bf642478);
+            
+    
+            var marker_0cc6a48620a0f8c13e641103467da600 = L.marker(
+                [25.0333448, 121.5668963],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_4fff16f4ebc3aad0d92c6c2b1d4011f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5b45aa4e03717e6b2ed80caf8759ef06 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_74c0a5035a3c8b926b551aaf2e1db4dc = $(`<div id="html_74c0a5035a3c8b926b551aaf2e1db4dc" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>易思腦科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8tz7o" target="_blank">【Product Development】Applied Scientist/Engineer — BCI & EEG (Realtime Affective Neuroscience)｜易思腦科技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> 台北市信義區</p>                 <p>🛠 <b>技能:</b> ['BCI', 'EEG', 'Machine Learning', 'Signal Processing', 'WebAssembly', 'Node.js', 'LLMs', 'Data Privacy']</p>             </div>             </div>`)[0];
+                popup_5b45aa4e03717e6b2ed80caf8759ef06.setContent(html_74c0a5035a3c8b926b551aaf2e1db4dc);
+            
+        
+
+        marker_0cc6a48620a0f8c13e641103467da600.bindPopup(popup_5b45aa4e03717e6b2ed80caf8759ef06)
+        ;
+
+        
+    
+    
+            marker_0cc6a48620a0f8c13e641103467da600.bindTooltip(
+                `<div>
+                     易思腦科技 - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0cc6a48620a0f8c13e641103467da600.setIcon(icon_4fff16f4ebc3aad0d92c6c2b1d4011f0);
+            
+    
+            var marker_d759d0beb8bc2c67513745b86f13c18d = L.marker(
+                [25.009235, 121.5200703],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_9cb05d965838895fe2da408e3c88d338 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_334de416f149f2efe90378404964e3c2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_69abd7a47c42e507714f38fe6ddd74e2 = $(`<div id="html_69abd7a47c42e507714f38fe6ddd74e2" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>遊悅科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8tb5h" target="_blank">遊戲數據分析 Game Data Analyst｜遊悅科技｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新北市永和區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', '數據分析', '統計分析', 'Tableau', '協作工具']</p>             </div>             </div>`)[0];
+                popup_334de416f149f2efe90378404964e3c2.setContent(html_69abd7a47c42e507714f38fe6ddd74e2);
+            
+        
+
+        marker_d759d0beb8bc2c67513745b86f13c18d.bindPopup(popup_334de416f149f2efe90378404964e3c2)
+        ;
+
+        
+    
+    
+            marker_d759d0beb8bc2c67513745b86f13c18d.bindTooltip(
+                `<div>
+                     遊悅科技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d759d0beb8bc2c67513745b86f13c18d.setIcon(icon_9cb05d965838895fe2da408e3c88d338);
+            
+    
+            var marker_dfbcaea4423f74421217d38516c1a35c = L.marker(
+                [25.0643611, 121.533468],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_b669d4faf44a74af0e79a90d5d1b41aa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_99a36eaac2ff9f3ea9b2d16de448eef5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_09414f576a1a6979f05d45a93113394a = $(`<div id="html_09414f576a1a6979f05d45a93113394a" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>台灣威立雅環境資源</b></h4>                 <h5><a href="https://www.104.com.tw/job/8unpm" target="_blank">BS&P Data Quality and Integration Engineer / BS&P 數據品質與整合工程師｜台灣威立雅環境資源｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市中山區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', '數據分析', '機器學習', 'KPI自動化']</p>             </div>             </div>`)[0];
+                popup_99a36eaac2ff9f3ea9b2d16de448eef5.setContent(html_09414f576a1a6979f05d45a93113394a);
+            
+        
+
+        marker_dfbcaea4423f74421217d38516c1a35c.bindPopup(popup_99a36eaac2ff9f3ea9b2d16de448eef5)
+        ;
+
+        
+    
+    
+            marker_dfbcaea4423f74421217d38516c1a35c.bindTooltip(
+                `<div>
+                     台灣威立雅環境資源 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dfbcaea4423f74421217d38516c1a35c.setIcon(icon_b669d4faf44a74af0e79a90d5d1b41aa);
+            
+    
+            var marker_f7fa83d029b63bc70bc247572f4102fb = L.marker(
+                [24.9673935, 121.5419418],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_fd6b2819ff6c9df35b30342dfb9ccdf0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e54768a08441021c26df857b9cea5f2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_10b22e7355514bc1d807e6da45a62e31 = $(`<div id="html_10b22e7355514bc1d807e6da45a62e31" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>賽輪思</b></h4>                 <h5><a href="https://www.104.com.tw/job/8tafx" target="_blank">Junior Research Scientist-Speech Synthesis｜賽輪思｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> 新北市新店區</p>                 <p>🛠 <b>技能:</b> ['Python', 'C/C++', 'PyTorch', 'TensorFlow', 'ONNX Runtime', 'TensorRT', 'TorchScript', 'BERT', 'GPT', 'Tacotron', 'FastSpeech', 'VITS', 'WaveNet', 'HiFi-GAN', 'MelGAN', 'LPCNet', 'NLP', 'Speech Signal Processing', 'Transformer-based Models', 'Quantization', 'Pruning', 'Knowledge Distillation', 'Voice Cloning', 'Emotional TTS']</p>             </div>             </div>`)[0];
+                popup_9e54768a08441021c26df857b9cea5f2.setContent(html_10b22e7355514bc1d807e6da45a62e31);
+            
+        
+
+        marker_f7fa83d029b63bc70bc247572f4102fb.bindPopup(popup_9e54768a08441021c26df857b9cea5f2)
+        ;
+
+        
+    
+    
+            marker_f7fa83d029b63bc70bc247572f4102fb.bindTooltip(
+                `<div>
+                     賽輪思 - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f7fa83d029b63bc70bc247572f4102fb.setIcon(icon_fd6b2819ff6c9df35b30342dfb9ccdf0);
+            
+    
+            var marker_d6ce01398c4017f6625643be2ddc8296 = L.marker(
+                [25.0375198, 121.5636796],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_d952b4e6b8a738de4cc405b074066dbe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93ab523641d05a50d1cb1d56e3ec53ba = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d1a793a827c08ab161f5e9ac418a9390 = $(`<div id="html_d1a793a827c08ab161f5e9ac418a9390" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>甌圖軟體開發</b></h4>                 <h5><a href="https://www.104.com.tw/job/8w0w8" target="_blank">Senior Cloud Data Engineer (GCP/Python)｜甌圖軟體開發｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> 台北市</p>                 <p>🛠 <b>技能:</b> ['Google Cloud Platform (GCP)', 'Python', 'Java', 'SQL', 'Terraform', 'Apache Airflow', 'BigQuery', 'Snowflake', 'GitHub Actions', 'Apache Beam', 'Kubernetes/GKE', 'Docker', 'Grafana', 'Data Vault Modelling']</p>             </div>             </div>`)[0];
+                popup_93ab523641d05a50d1cb1d56e3ec53ba.setContent(html_d1a793a827c08ab161f5e9ac418a9390);
+            
+        
+
+        marker_d6ce01398c4017f6625643be2ddc8296.bindPopup(popup_93ab523641d05a50d1cb1d56e3ec53ba)
+        ;
+
+        
+    
+    
+            marker_d6ce01398c4017f6625643be2ddc8296.bindTooltip(
+                `<div>
+                     甌圖軟體開發 - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d6ce01398c4017f6625643be2ddc8296.setIcon(icon_d952b4e6b8a738de4cc405b074066dbe);
+            
+    
+            var marker_08fbcedae0a428c6ad0f913175c1b6f7 = L.marker(
+                [25.065986, 121.515514],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_666c30fcef77809dc15ba21ee22fb9df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0b83f60de2da095a81d903f140546f7e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_49a8e945b6a486749ef85c15d67de0ae = $(`<div id="html_49a8e945b6a486749ef85c15d67de0ae" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>晟曦核酸基因分子生物科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8ral7" target="_blank">算法科學家/資料科學家/數據分析師｜晟曦核酸基因分子生物科技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 75000</p>                 <p>📍 <b>地點:</b> 台北市大同區</p>                 <p>🛠 <b>技能:</b> ['Python', 'R', '機器學習', '分子模擬', '數據分析']</p>             </div>             </div>`)[0];
+                popup_0b83f60de2da095a81d903f140546f7e.setContent(html_49a8e945b6a486749ef85c15d67de0ae);
+            
+        
+
+        marker_08fbcedae0a428c6ad0f913175c1b6f7.bindPopup(popup_0b83f60de2da095a81d903f140546f7e)
+        ;
+
+        
+    
+    
+            marker_08fbcedae0a428c6ad0f913175c1b6f7.bindTooltip(
+                `<div>
+                     晟曦核酸基因分子生物科技 - 75000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_08fbcedae0a428c6ad0f913175c1b6f7.setIcon(icon_666c30fcef77809dc15ba21ee22fb9df);
+            
+    
+            var marker_6290f780ee9eeeb29ed138fdd423f432 = L.marker(
+                [25.0265152, 121.534395],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_dc43bed550b860b90501cdb61d2284f1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd81fd306d78998859170af52e0cee34 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ad38aa571579ef9c24ac78d94778069a = $(`<div id="html_ad38aa571579ef9c24ac78d94778069a" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>AI 資料工程師（數位孿生領域）</b></h4>                 <h5><a href="https://www.104.com.tw/job/8wad9" target="_blank">AI / Data Engineer for Digital Twin｜ AI 資料工程師（數位孿生領域）｜寶舖建設｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 112500</p>                 <p>📍 <b>地點:</b> 台北市大安區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'RAG', 'NLP', '機器學習', '資料工程', '向量資料庫', 'Prompt Engineering', 'Chatbot', 'Docker', 'Kubernetes', '雲端部署']</p>             </div>             </div>`)[0];
+                popup_cd81fd306d78998859170af52e0cee34.setContent(html_ad38aa571579ef9c24ac78d94778069a);
+            
+        
+
+        marker_6290f780ee9eeeb29ed138fdd423f432.bindPopup(popup_cd81fd306d78998859170af52e0cee34)
+        ;
+
+        
+    
+    
+            marker_6290f780ee9eeeb29ed138fdd423f432.bindTooltip(
+                `<div>
+                     AI 資料工程師（數位孿生領域） - 112500
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6290f780ee9eeeb29ed138fdd423f432.setIcon(icon_dc43bed550b860b90501cdb61d2284f1);
+            
+    
+            var marker_da6f32e0f190e5c3b5ec6999cebe9bcf = L.marker(
+                [25.069664, 121.5889983],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_b8653f784673a32ab1d79513a7fae329 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9f0f640052bde5a5af5ee7b1a821e091 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a413392c9ae6cdf2cf16cee8a5be1681 = $(`<div id="html_a413392c9ae6cdf2cf16cee8a5be1681" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>中裕新藥</b></h4>                 <h5><a href="https://www.104.com.tw/job/8wuh4" target="_blank">Principal Scientist / Associate Director｜中裕新藥｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市內湖區</p>                 <p>🛠 <b>技能:</b> ['抗體藥物開發', 'ADC藥物研發', 'ICH/FDA/EMA法規', '臨床前開發', '跨部門協作', '英文溝通']</p>             </div>             </div>`)[0];
+                popup_9f0f640052bde5a5af5ee7b1a821e091.setContent(html_a413392c9ae6cdf2cf16cee8a5be1681);
+            
+        
+
+        marker_da6f32e0f190e5c3b5ec6999cebe9bcf.bindPopup(popup_9f0f640052bde5a5af5ee7b1a821e091)
+        ;
+
+        
+    
+    
+            marker_da6f32e0f190e5c3b5ec6999cebe9bcf.bindTooltip(
+                `<div>
+                     中裕新藥 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_da6f32e0f190e5c3b5ec6999cebe9bcf.setIcon(icon_b8653f784673a32ab1d79513a7fae329);
+            
+    
+            var marker_ed078b97905ad182d2a2522c304bf1ab = L.marker(
+                [25.082743, 121.438156],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_ca7c451aa570d0548e4fcbb438ee754d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1fa6ac3cac06757b7f2d80450c86acf0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b49d3dbbc0331a74224a0a24b4bd233d = $(`<div id="html_b49d3dbbc0331a74224a0a24b4bd233d" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>汎球生物科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/71gjl" target="_blank">Molecular Associate Scientist (分子生化副研究員)｜汎球生物科技｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 38000</p>                 <p>📍 <b>地點:</b> 新北市五股區</p>                 <p>🛠 <b>技能:</b> ['動物組織處理', '放射性標記技術', '受體結合實驗', '科學創新', '檢測方法設計', '實驗室維護']</p>             </div>             </div>`)[0];
+                popup_1fa6ac3cac06757b7f2d80450c86acf0.setContent(html_b49d3dbbc0331a74224a0a24b4bd233d);
+            
+        
+
+        marker_ed078b97905ad182d2a2522c304bf1ab.bindPopup(popup_1fa6ac3cac06757b7f2d80450c86acf0)
+        ;
+
+        
+    
+    
+            marker_ed078b97905ad182d2a2522c304bf1ab.bindTooltip(
+                `<div>
+                     汎球生物科技 - 38000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ed078b97905ad182d2a2522c304bf1ab.setIcon(icon_ca7c451aa570d0548e4fcbb438ee754d);
+            
+    
+            var marker_3a214de341b39d5c5fc1695d64ce6499 = L.marker(
+                [25.069664, 121.5889983],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_0d0218681291e1b8ec223e049e5b0938 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_47e9868136c8495dbdc523b5ca6ecc28 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6dc0d37b8d2e587def6ab376d2a3be5f = $(`<div id="html_6dc0d37b8d2e587def6ab376d2a3be5f" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>台達電子工業 _DELTA ELECTRONICS INC.</b></h4>                 <h5><a href="https://www.104.com.tw/job/85wgn" target="_blank">Data Architect_企業資料治理_資訊處(內湖)｜台達電子工業 _DELTA ELECTRONICS INC.｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市內湖區</p>                 <p>🛠 <b>技能:</b> ['Data Architecture Design', 'Data Governance Frameworks', 'Data Mart Implementation', 'Data Quality Management', 'System Architecture Design', 'Cross-Domain Project Leadership', 'Data Integration Tools']</p>             </div>             </div>`)[0];
+                popup_47e9868136c8495dbdc523b5ca6ecc28.setContent(html_6dc0d37b8d2e587def6ab376d2a3be5f);
+            
+        
+
+        marker_3a214de341b39d5c5fc1695d64ce6499.bindPopup(popup_47e9868136c8495dbdc523b5ca6ecc28)
+        ;
+
+        
+    
+    
+            marker_3a214de341b39d5c5fc1695d64ce6499.bindTooltip(
+                `<div>
+                     台達電子工業 _DELTA ELECTRONICS INC. - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3a214de341b39d5c5fc1695d64ce6499.setIcon(icon_0d0218681291e1b8ec223e049e5b0938);
+            
+    
+            var marker_023f84c84cfc4be4a83f619391a85aa0 = L.marker(
+                [25.0506448, 121.2917322],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_9de03e08f56e715305cda06cbe43b4be = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5290638b6637e5805c565baf0112490e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_de18b339f340e1fa902f7b2c0afc3a96 = $(`<div id="html_de18b339f340e1fa902f7b2c0afc3a96" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>台新藥</b></h4>                 <h5><a href="https://www.104.com.tw/job/8ropl" target="_blank">Associate or Research Scientist (副研究員／研究員)｜台新藥｜桃園市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 桃園市蘆竹區</p>                 <p>🛠 <b>技能:</b> ['Bio-analytical methods', 'Bio-processing', 'Pharmacokinetics (PK)', 'Pharmacodynamics (PD)', 'Toxicology', 'Regulatory documentation', 'Project management', 'English communication']</p>             </div>             </div>`)[0];
+                popup_5290638b6637e5805c565baf0112490e.setContent(html_de18b339f340e1fa902f7b2c0afc3a96);
+            
+        
+
+        marker_023f84c84cfc4be4a83f619391a85aa0.bindPopup(popup_5290638b6637e5805c565baf0112490e)
+        ;
+
+        
+    
+    
+            marker_023f84c84cfc4be4a83f619391a85aa0.bindTooltip(
+                `<div>
+                     台新藥 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_023f84c84cfc4be4a83f619391a85aa0.setIcon(icon_9de03e08f56e715305cda06cbe43b4be);
+            
+    
+            var marker_a9578f9c289cc7b4349e719add0c8b41 = L.marker(
+                [25.0643611, 121.533468],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_c44e61b32af213ae7905530cb1c5c613 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5765cd08f69711b59080e71fe04cba7b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2e9cdc406e3cf7fefbb6e0390225d810 = $(`<div id="html_2e9cdc406e3cf7fefbb6e0390225d810" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>大數據</b></h4>                 <h5><a href="https://www.104.com.tw/job/8qfaf" target="_blank">數據編輯實習生 / Data Intern｜大數據｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 34000</p>                 <p>📍 <b>地點:</b> 台北市中山區</p>                 <p>🛠 <b>技能:</b> ['Excel', 'Google Sheet', 'KEYPO', 'GA4', 'Google Trends']</p>             </div>             </div>`)[0];
+                popup_5765cd08f69711b59080e71fe04cba7b.setContent(html_2e9cdc406e3cf7fefbb6e0390225d810);
+            
+        
+
+        marker_a9578f9c289cc7b4349e719add0c8b41.bindPopup(popup_5765cd08f69711b59080e71fe04cba7b)
+        ;
+
+        
+    
+    
+            marker_a9578f9c289cc7b4349e719add0c8b41.bindTooltip(
+                `<div>
+                     大數據 - 34000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a9578f9c289cc7b4349e719add0c8b41.setIcon(icon_c44e61b32af213ae7905530cb1c5c613);
+            
+    
+            var marker_3f9360091a48e9bc653c6cb4677f9b50 = L.marker(
+                [25.069664, 121.5889983],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_7ad956cd3e0d002842a38d4f808bca8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_94b88653849b00971fb89b5ef10468c3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8a8ff8e8f26452d00a8f36a85fbe8d34 = $(`<div id="html_8a8ff8e8f26452d00a8f36a85fbe8d34" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>星展(台灣)商業銀行</b></h4>                 <h5><a href="https://www.104.com.tw/job/8tilu" target="_blank">VP, Data/Business Analyst, Consumer Banking, Data Chapter｜星展(台灣)商業銀行｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市內湖區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'AWS', '數據分析', '資料視覺化']</p>             </div>             </div>`)[0];
+                popup_94b88653849b00971fb89b5ef10468c3.setContent(html_8a8ff8e8f26452d00a8f36a85fbe8d34);
+            
+        
+
+        marker_3f9360091a48e9bc653c6cb4677f9b50.bindPopup(popup_94b88653849b00971fb89b5ef10468c3)
+        ;
+
+        
+    
+    
+            marker_3f9360091a48e9bc653c6cb4677f9b50.bindTooltip(
+                `<div>
+                     星展(台灣)商業銀行 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3f9360091a48e9bc653c6cb4677f9b50.setIcon(icon_7ad956cd3e0d002842a38d4f808bca8f);
+            
+    
+            var marker_82e05141ac85d802ed200e7750343bd2 = L.marker(
+                [25.069664, 121.5889983],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_fa5108c90e1dbb6471590c47c265c25e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6e73423e9d3b1d5311966656c8639493 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6e8cf8f9fd452bdf653c0c2233154cd5 = $(`<div id="html_6e8cf8f9fd452bdf653c0c2233154cd5" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>美商Fortinet_英屬蓋曼群島商防特網</b></h4>                 <h5><a href="https://www.104.com.tw/job/477n9" target="_blank">Anti-Virus Research Scientist/Engineer 資安防毒分析師 - Taipei (Req: 20410)｜美商Fortinet_英屬蓋曼群島商防特網｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市內湖區</p>                 <p>🛠 <b>技能:</b> ['Python', 'C', '逆向工程', '惡意程式分析']</p>             </div>             </div>`)[0];
+                popup_6e73423e9d3b1d5311966656c8639493.setContent(html_6e8cf8f9fd452bdf653c0c2233154cd5);
+            
+        
+
+        marker_82e05141ac85d802ed200e7750343bd2.bindPopup(popup_6e73423e9d3b1d5311966656c8639493)
+        ;
+
+        
+    
+    
+            marker_82e05141ac85d802ed200e7750343bd2.bindTooltip(
+                `<div>
+                     美商Fortinet_英屬蓋曼群島商防特網 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_82e05141ac85d802ed200e7750343bd2.setIcon(icon_fa5108c90e1dbb6471590c47c265c25e);
+            
+    
+            var marker_1b275e2ed5759a412951a3b221b39dc3 = L.marker(
+                [24.839682, 121.0040779],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_e3eb0dd688ff8d92743140b58d4f8b2a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad4391b55d9799fb216da117c82fb3a9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_296194617ec9c9f7705241c480c17747 = $(`<div id="html_296194617ec9c9f7705241c480c17747" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>台康生技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8w316" target="_blank">竹北分公司-製造技術處/文件支援組-資料工程師｜台康生技｜新竹縣－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新竹縣竹北市</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'pandas', 'numpy', 'Modbus', 'OPC-UA', 'EtherNet/IP', 'Data Pipeline', 'ETL', 'Power BI', 'R']</p>             </div>             </div>`)[0];
+                popup_ad4391b55d9799fb216da117c82fb3a9.setContent(html_296194617ec9c9f7705241c480c17747);
+            
+        
+
+        marker_1b275e2ed5759a412951a3b221b39dc3.bindPopup(popup_ad4391b55d9799fb216da117c82fb3a9)
+        ;
+
+        
+    
+    
+            marker_1b275e2ed5759a412951a3b221b39dc3.bindTooltip(
+                `<div>
+                     台康生技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1b275e2ed5759a412951a3b221b39dc3.setIcon(icon_e3eb0dd688ff8d92743140b58d4f8b2a);
+            
+    
+            var marker_2ddf69a7af2dda9d678668634a9c3b62 = L.marker(
+                [25.0333448, 121.5668963],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_4811bbc2ee91480c0c5260afda238fc8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "question-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad1e65d880c2bd8b94e641a7ae5b77cf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_445812838c8333dfcea8ea49f18534f3 = $(`<div id="html_445812838c8333dfcea8ea49f18534f3" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>英霸聲學科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8lcxx" target="_blank">[全職] AI Deep Learning DSP 演算法工程師｜英霸聲學科技｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 0</p>                 <p>📍 <b>地點:</b> 台北市信義區</p>                 <p>🛠 <b>技能:</b> ['Python', 'PyTorch', 'TensorFlow', 'librosa', 'Kaldi', 'C/C++', '深度學習', '音訊訊號處理', '機器學習']</p>             </div>             </div>`)[0];
+                popup_ad1e65d880c2bd8b94e641a7ae5b77cf.setContent(html_445812838c8333dfcea8ea49f18534f3);
+            
+        
+
+        marker_2ddf69a7af2dda9d678668634a9c3b62.bindPopup(popup_ad1e65d880c2bd8b94e641a7ae5b77cf)
+        ;
+
+        
+    
+    
+            marker_2ddf69a7af2dda9d678668634a9c3b62.bindTooltip(
+                `<div>
+                     英霸聲學科技 - 0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2ddf69a7af2dda9d678668634a9c3b62.setIcon(icon_4811bbc2ee91480c0c5260afda238fc8);
+            
+    
+            var marker_1d027225d28c33bc8d6ce28a6dcadcf0 = L.marker(
+                [25.045709, 121.5194915],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_0b16f048bf51353cc11ddfa3b7bcc4e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_28f81bb13bc5907a244cb06ed759384d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_388537589f10cf7b533743dcd808f9bd = $(`<div id="html_388537589f10cf7b533743dcd808f9bd" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>凱基證券</b></h4>                 <h5><a href="https://www.104.com.tw/job/8wlk4" target="_blank">【凱基證券/數位創新部】資料科學家/ AI模型工程師｜凱基證券｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市中正區忠孝西路</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'AWS', '機器學習', '深度學習', '數據分析', '模型優化', 'LLM', 'Multi-Agent']</p>             </div>             </div>`)[0];
+                popup_28f81bb13bc5907a244cb06ed759384d.setContent(html_388537589f10cf7b533743dcd808f9bd);
+            
+        
+
+        marker_1d027225d28c33bc8d6ce28a6dcadcf0.bindPopup(popup_28f81bb13bc5907a244cb06ed759384d)
+        ;
+
+        
+    
+    
+            marker_1d027225d28c33bc8d6ce28a6dcadcf0.bindTooltip(
+                `<div>
+                     凱基證券 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1d027225d28c33bc8d6ce28a6dcadcf0.setIcon(icon_0b16f048bf51353cc11ddfa3b7bcc4e6);
+            
+    
+            var marker_ff34d7aae4374be5b38dcdbad112fc1b = L.marker(
+                [25.0265152, 121.534395],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_32625a958d54521bc97ad514b39f5e2c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9c9bf22188341d46ea7c857b09199884 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2c82c5241aa1f156e8479b86e716a737 = $(`<div id="html_2c82c5241aa1f156e8479b86e716a737" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>果友科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8urkt" target="_blank">數據工程師(Data Engineer) - Python/ETL/MongoDB｜果友科技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市大安區</p>                 <p>🛠 <b>技能:</b> ['Python', 'ETL', 'Airflow', 'pandas', 'numpy', 'MongoDB', 'Git', 'CI/CD']</p>             </div>             </div>`)[0];
+                popup_9c9bf22188341d46ea7c857b09199884.setContent(html_2c82c5241aa1f156e8479b86e716a737);
+            
+        
+
+        marker_ff34d7aae4374be5b38dcdbad112fc1b.bindPopup(popup_9c9bf22188341d46ea7c857b09199884)
+        ;
+
+        
+    
+    
+            marker_ff34d7aae4374be5b38dcdbad112fc1b.bindTooltip(
+                `<div>
+                     果友科技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ff34d7aae4374be5b38dcdbad112fc1b.setIcon(icon_32625a958d54521bc97ad514b39f5e2c);
+            
+    
+            var marker_344b6f1d72885c4682ff8663fcb17b2d = L.marker(
+                [25.0333448, 121.5668963],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_a40a72a1b0c8e95884f32961bc5daa1d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bd95ab8087bc31f4da193d33cffddcc2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_27e6256949e7a4ca4dbb93bcee6db6c0 = $(`<div id="html_27e6256949e7a4ca4dbb93bcee6db6c0" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>雷亞遊戲</b></h4>                 <h5><a href="https://www.104.com.tw/job/8cxrk" target="_blank">【雷亞遊戲_產品支援處】Data Analyst｜雷亞遊戲｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市信義區</p>                 <p>🛠 <b>技能:</b> ['SQL', 'Tableau', 'Power BI', 'Looker Studio', 'Python', 'R', 'BigQuery', 'MongoDB', 'A/B testing']</p>             </div>             </div>`)[0];
+                popup_bd95ab8087bc31f4da193d33cffddcc2.setContent(html_27e6256949e7a4ca4dbb93bcee6db6c0);
+            
+        
+
+        marker_344b6f1d72885c4682ff8663fcb17b2d.bindPopup(popup_bd95ab8087bc31f4da193d33cffddcc2)
+        ;
+
+        
+    
+    
+            marker_344b6f1d72885c4682ff8663fcb17b2d.bindTooltip(
+                `<div>
+                     雷亞遊戲 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_344b6f1d72885c4682ff8663fcb17b2d.setIcon(icon_a40a72a1b0c8e95884f32961bc5daa1d);
+            
+    
+            var marker_d89911ea889fbeb6e7e283a472e1c98d = L.marker(
+                [25.0545779, 121.6065999],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_594aee0193dfb9b8a4906ded976b6910 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a13a5df9769cea2641dae53167338e6c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_42b0d899acf55807df3d3020ea365b08 = $(`<div id="html_42b0d899acf55807df3d3020ea365b08" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>瞬聯科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8va9t" target="_blank">Data Engineer 數據工程師｜瞬聯科技｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市南港區</p>                 <p>🛠 <b>技能:</b> ['AWS', 'EC2', 'S3', 'Redshift', 'Glue', 'Lambda', 'Athena', 'ETL', 'API', 'Data Modeling', 'QuickSight']</p>             </div>             </div>`)[0];
+                popup_a13a5df9769cea2641dae53167338e6c.setContent(html_42b0d899acf55807df3d3020ea365b08);
+            
+        
+
+        marker_d89911ea889fbeb6e7e283a472e1c98d.bindPopup(popup_a13a5df9769cea2641dae53167338e6c)
+        ;
+
+        
+    
+    
+            marker_d89911ea889fbeb6e7e283a472e1c98d.bindTooltip(
+                `<div>
+                     瞬聯科技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d89911ea889fbeb6e7e283a472e1c98d.setIcon(icon_594aee0193dfb9b8a4906ded976b6910);
+            
+    
+            var marker_73de3deef9702c62dca3b9864f079c43 = L.marker(
+                [23.07897, 120.295138],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_2df5994b3ae5fcd97346a82f0f38065e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a81e33284fc50f400f318f36dc05259 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_995f681fee57a39dbb6a902657b00107 = $(`<div id="html_995f681fee57a39dbb6a902657b00107" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>漢達生技醫藥</b></h4>                 <h5><a href="https://www.104.com.tw/job/8vvd6" target="_blank">分析開發研究員(Analytical Development Scientist – Pharmaceuticals) 副研究員/研究員/資深研究員｜漢達生技醫藥｜台南市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台南市新市區</p>                 <p>🛠 <b>技能:</b> ['分析方法開發', 'GMP', 'ICH', 'USP', 'API分析', '溶離度試驗', 'CMC文件撰寫', '穩定性試驗']</p>             </div>             </div>`)[0];
+                popup_4a81e33284fc50f400f318f36dc05259.setContent(html_995f681fee57a39dbb6a902657b00107);
+            
+        
+
+        marker_73de3deef9702c62dca3b9864f079c43.bindPopup(popup_4a81e33284fc50f400f318f36dc05259)
+        ;
+
+        
+    
+    
+            marker_73de3deef9702c62dca3b9864f079c43.bindTooltip(
+                `<div>
+                     漢達生技醫藥 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_73de3deef9702c62dca3b9864f079c43.setIcon(icon_2df5994b3ae5fcd97346a82f0f38065e);
+            
+    
+            var marker_811fc63a02c0081776dc40878e5f0420 = L.marker(
+                [25.069664, 121.5889983],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_942cd40c7db5f6ddd3650ce8b87aff19 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9b4eaa4fec3b0b250227ef35f8490c4d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8fc424d82292affb6dbb92798360c1cd = $(`<div id="html_8fc424d82292affb6dbb92798360c1cd" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>台達電子工業 _DELTA ELECTRONICS INC.</b></h4>                 <h5><a href="https://www.104.com.tw/job/8kn2x" target="_blank">Senior Data Engineer_企業資料治理_資訊處(內湖)｜台達電子工業 _DELTA ELECTRONICS INC.｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市內湖區</p>                 <p>🛠 <b>技能:</b> ['Python', 'C#', 'SQL', 'NoSQL', 'Spark', 'Kafka', 'Nifi', 'Airflow', 'SAP4Hana']</p>             </div>             </div>`)[0];
+                popup_9b4eaa4fec3b0b250227ef35f8490c4d.setContent(html_8fc424d82292affb6dbb92798360c1cd);
+            
+        
+
+        marker_811fc63a02c0081776dc40878e5f0420.bindPopup(popup_9b4eaa4fec3b0b250227ef35f8490c4d)
+        ;
+
+        
+    
+    
+            marker_811fc63a02c0081776dc40878e5f0420.bindTooltip(
+                `<div>
+                     台達電子工業 _DELTA ELECTRONICS INC. - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_811fc63a02c0081776dc40878e5f0420.setIcon(icon_942cd40c7db5f6ddd3650ce8b87aff19);
+            
+    
+            var marker_14ff8f73e18daf43e536df40079c5e41 = L.marker(
+                [25.0498852, 121.5772719],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_ba8044bb59dc14e57d584bef3dc955c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_66807832f8d18f80a6f6cdf852e9e891 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1a05066141acb9bc185c89dae587e7a4 = $(`<div id="html_1a05066141acb9bc185c89dae587e7a4" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>百仕聯</b></h4>                 <h5><a href="https://www.104.com.tw/job/8uib3" target="_blank">【金融科技】Data Team Lead｜百仕聯｜台北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 台北市松山區</p>                 <p>🛠 <b>技能:</b> ['ETL', 'Data Modeling', 'Cloud (GCP)', 'Data Infrastructure', 'Data Engineering']</p>             </div>             </div>`)[0];
+                popup_66807832f8d18f80a6f6cdf852e9e891.setContent(html_1a05066141acb9bc185c89dae587e7a4);
+            
+        
+
+        marker_14ff8f73e18daf43e536df40079c5e41.bindPopup(popup_66807832f8d18f80a6f6cdf852e9e891)
+        ;
+
+        
+    
+    
+            marker_14ff8f73e18daf43e536df40079c5e41.bindTooltip(
+                `<div>
+                     百仕聯 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_14ff8f73e18daf43e536df40079c5e41.setIcon(icon_ba8044bb59dc14e57d584bef3dc955c2);
+            
+    
+            var marker_2f655a9047eda3be4656d2a23d0b8018 = L.marker(
+                [24.7780435, 121.0163196],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_5e38dda61e8b881e2308150207f99c84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_52854e1fd21e1280ad309ed501e03ece = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b021d14b53d8c595096b9642b8b8e5cd = $(`<div id="html_b021d14b53d8c595096b9642b8b8e5cd" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>新代科技</b></h4>                 <h5><a href="https://www.104.com.tw/job/8x2pi" target="_blank">20 資訊AI工程師｜新代科技｜新竹市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新竹市科學工業園區</p>                 <p>🛠 <b>技能:</b> ['Python', 'API開發', '機器學習', 'RAG', '自然語言處理']</p>             </div>             </div>`)[0];
+                popup_52854e1fd21e1280ad309ed501e03ece.setContent(html_b021d14b53d8c595096b9642b8b8e5cd);
+            
+        
+
+        marker_2f655a9047eda3be4656d2a23d0b8018.bindPopup(popup_52854e1fd21e1280ad309ed501e03ece)
+        ;
+
+        
+    
+    
+            marker_2f655a9047eda3be4656d2a23d0b8018.bindTooltip(
+                `<div>
+                     新代科技 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2f655a9047eda3be4656d2a23d0b8018.setIcon(icon_5e38dda61e8b881e2308150207f99c84);
+            
+    
+            var marker_eb71ca720fcaa63e9d07873b00807e54 = L.marker(
+                [24.7362436, 121.0910952],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_6cedfdb2a4a1cfb9f6848a8fb06ef04f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_66a6666e7ce3b8950591e27b541d565c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b53f71c78f5c5d5899007b149b59cfa4 = $(`<div id="html_b53f71c78f5c5d5899007b149b59cfa4" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>兆凌</b></h4>                 <h5><a href="https://www.104.com.tw/job/7d1fd" target="_blank">Organic/Polymer Chemist/Scientist (有機/高分子化學研發工程師)｜兆凌｜新竹縣－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 60000</p>                 <p>📍 <b>地點:</b> 新竹縣竹東鎮</p>                 <p>🛠 <b>技能:</b> ['材料分析', '化學合成', '光學材料開發', '高分子製造技術', '專利文獻分析']</p>             </div>             </div>`)[0];
+                popup_66a6666e7ce3b8950591e27b541d565c.setContent(html_b53f71c78f5c5d5899007b149b59cfa4);
+            
+        
+
+        marker_eb71ca720fcaa63e9d07873b00807e54.bindPopup(popup_66a6666e7ce3b8950591e27b541d565c)
+        ;
+
+        
+    
+    
+            marker_eb71ca720fcaa63e9d07873b00807e54.bindTooltip(
+                `<div>
+                     兆凌 - 60000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eb71ca720fcaa63e9d07873b00807e54.setIcon(icon_6cedfdb2a4a1cfb9f6848a8fb06ef04f);
+            
+    
+            var marker_267b22dff9fbcd6cdb4cfb867992b459 = L.marker(
+                [22.586425, 120.318583],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_28f657760647066f178b3a0c99b7b7bc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d39b063204c9a347a3c5d5bb82519635 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_559801cf27cf92097d17018b2e3ec97c = $(`<div id="html_559801cf27cf92097d17018b2e3ec97c" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>Linker Vision Co., Ltd._鑫蘊林科</b></h4>                 <h5><a href="https://www.104.com.tw/job/8u7kl" target="_blank">Data Analyst 資料分析師 (高雄)｜Linker Vision Co., Ltd._鑫蘊林科｜高雄市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 高雄市前鎮區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'Power Automate', 'RPA', 'AI模型優化', '專案管理']</p>             </div>             </div>`)[0];
+                popup_d39b063204c9a347a3c5d5bb82519635.setContent(html_559801cf27cf92097d17018b2e3ec97c);
+            
+        
+
+        marker_267b22dff9fbcd6cdb4cfb867992b459.bindPopup(popup_d39b063204c9a347a3c5d5bb82519635)
+        ;
+
+        
+    
+    
+            marker_267b22dff9fbcd6cdb4cfb867992b459.bindTooltip(
+                `<div>
+                     Linker Vision Co., Ltd._鑫蘊林科 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_267b22dff9fbcd6cdb4cfb867992b459.setIcon(icon_28f657760647066f178b3a0c99b7b7bc);
+            
+    
+            var marker_53d3d755562aab77925a7618391b8922 = L.marker(
+                [25.0641586, 121.6587475],
+                {
+}
+            ).addTo(marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300);
+        
+    
+            var icon_6e121842fa611962cc41d514f985c3ee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b796a7aae60d46b8bb2625658bf32ec = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3944e1fa303188e9638446be2f711857 = $(`<div id="html_3944e1fa303188e9638446be2f711857" style="width: 100.0%; height: 100.0%;">             <div style="width:300px">                 <h4><b>聯合報</b></h4>                 <h5><a href="https://www.104.com.tw/job/7o52w" target="_blank">【數據發展部】數據分析師 (內容開發與經營分析)｜聯合報｜新北市－104 人力銀行</a></h5>                 <hr>                 <p>💰 <b>月薪:</b> 40000</p>                 <p>📍 <b>地點:</b> 新北市汐止區</p>                 <p>🛠 <b>技能:</b> ['Python', 'SQL', 'GCP', 'Google Analytic 4', 'Looker studio', 'Excel', 'VBA', 'Power Point', 'Machine Learning', 'Generative AI']</p>             </div>             </div>`)[0];
+                popup_8b796a7aae60d46b8bb2625658bf32ec.setContent(html_3944e1fa303188e9638446be2f711857);
+            
+        
+
+        marker_53d3d755562aab77925a7618391b8922.bindPopup(popup_8b796a7aae60d46b8bb2625658bf32ec)
+        ;
+
+        
+    
+    
+            marker_53d3d755562aab77925a7618391b8922.bindTooltip(
+                `<div>
+                     聯合報 - 40000
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_53d3d755562aab77925a7618391b8922.setIcon(icon_6e121842fa611962cc41d514f985c3ee);
+            
+    
+            marker_cluster_7ccaec1f1b801ebc9d4b2617ae00e300.addTo(map_8107fac5be4d67def5a0d58f7709f85f);
+        
+</script>
+</html>

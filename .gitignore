@@ -1,0 +1,19 @@
+# Python 暫存檔
+__pycache__/
+*.py[cod]
+
+# 環境變數
+.env
+.venv
+env/
+venv/
+
+# 資料夾
+# data/
+
+# VS Code 設定
+.vscode/
+
+# Playwright 錄製檔
+test-results/
+playwright-report/

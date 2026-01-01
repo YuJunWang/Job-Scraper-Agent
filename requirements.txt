@@ -1,0 +1,10 @@
+pandas
+beautifulsoup4
+python-dotenv
+playwright
+markdownify
+langchain-groq
+langchain-core
+pydantic
+folium
+geopy
